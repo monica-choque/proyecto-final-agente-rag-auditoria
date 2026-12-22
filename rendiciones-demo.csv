@@ -1,0 +1,5 @@
+ID_Gasto,Colaborador,Fecha_Gasto,Fecha_Rendicion,Concepto,Categoria,Importe,Moneda,Comprobante_Valido,Estado_IA,Observacion_IA,Fuente_Documental
+G001,Colaborador 1,01/12/2026,05/12/2026,Hotel por viaje laboral,Alojamiento,120000,ARS,SI,,,
+G002,Colaborador 2,01/12/2026,18/12/2026,Taxi por reunión laboral,Transporte,15000,ARS,SI,,,
+G003,Colaborador 3,02/12/2026,05/12/2026,Almuerzo laboral,Alimentación,25000,ARS,NO,,,
+G004,Colaborador 4,03/12/2026,06/12/2026,Gasto varios,Otros,45000,ARS,Sin Informar,,,
